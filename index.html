@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather.X</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <!-- HEADER STARTS HERE -->
+    <header>
+        <span id="logo"><img src="./images/logo.png" alt="">Weather.X</span>
+        <!-- NAVBAR STARTS HERE-->
+        <nav>
+            <div>
+                <input type="text" id="searchBox" placeholder="Search City...">
+                <button id="searchButton"><img src="./images/search.png" alt=""></button>
+            </div>
+            <button id="locationButton">◉ Current Location</button>
+        </nav>
+        <!-- NAVBAR ENDS HERE-->
+    </header>
+    <!-- HEADER ENDS HERE -->
+
+    <!-- MAIN SECTION STARTS HERE -->
+    <main>
+
+        <!-- CURRENT DATA SECTION STARTS HERE -->
+        <section id="currentData">
+            <h4>Now</h4>
+            <br>
+            <span id="temp">
+                <h2 id="temperature">-/-&deg;c </h2>
+                <img src="./images/logo.png" class="temperature-logo" alt="">
+            </span>
+            <br />
+            <p id="description">Description</p>
+            <br />
+            <hr>
+            <br />
+            <span class="date">
+                <img src="./images/calendar.png" alt="">
+                <p id="currentDay">Day</p>
+            </span>
+            <br />
+            <span class="location">
+                <img src="./images/location.png" alt="">
+                <p id="country-location">Country</p>
+                <pre> <sub>,</sub></pre>
+                <p id="city-location">City</p>
+            </span>
+        </section>
+        <!-- CURRENT DATA SECTION ENDS HERE -->
+
+        <!-- HIGHLIGHTS DATA SECTION STARTS HERE -->
+        <section id="highlights">
+
+            <!-- AIR  QUALITY INDEX INSIDE HIGHLIGHTS DATA SECTION STARTS HERE -->
+            <div id="inner-content">
+                <div class="outer-title">
+                    <h4>Air Quality Index</h4>
+                    <span id="air-quality-badge">aqi</span>
+                </div>
+                <div id="air-quality">
+                    <img src="./images/wind.png" alt="">
+                    <span>
+                        <span>PM2.5</span>
+                        <p id="pm2.5">-/-</p>
+                    </span>
+
+                    <span>
+                        <span>SO2</span>
+                        <p id="so2">-/-</p>
+                    </span>
+
+                    <span>
+                        <span>NO2</span>
+                        <p id="no2">-/-</p>
+                    </span>
+
+                    <span>
+                        <span>O3</span>
+                        <p id="o3">-/-</p>
+                    </span>
+                </div>
+            </div>
+            <!-- AIR  QUALITY INDEX INSIDE HIGHLIGHTS DATA SECTION ENDS HERE -->
+
+            <!-- SUNRISE & SUNSET SECTION INSIDE HIGHLIGHTS DATA SECTION ENDS HERE -->
+            <div id="sunrise-set">
+                <h4>Sunrise & Sunset</h4>
+                <div id="inner">
+                    <div class="rise">
+                        <img src="./images/sunrise.png" alt="">
+                        <span>
+                            <span>Sunrise</span>
+                            <p id="sunrise">-/- : -/- AM</p>
+                        </span>
+                    </div>
+
+                    <div class="rise">
+                        <img src="./images/moon.png" alt="">
+                        <span>
+                            <span>Sunset</span>
+                            <p id="sunset">-/- : -/- PM</p>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <!-- SUNRISE & SUNSET SECTION INSIDE HIGHLIGHTS DATA SECTION ENDS HERE -->
+            
+            <!-- HUMIDITY, PRESSURE, VISIBILITY, FEELS-LIKE INSIDE HIGHLIGHTS DATA SECTION STARTS HERE -->
+            <div class="more-info">
+                <span>Humidity</span>
+                <div>
+                    <img src="./images/humidity.png" alt="">
+                    <p id="humidity">-/- %</p>
+                </div>
+            </div>
+
+            <div class="more-info">
+                <span>Pressure</span>
+                <div>
+                    <img src="./images/haze.png" alt="">
+                    <p id="pressure">-/- hPa</p>
+                </div>
+            </div>
+
+            <div class="more-info">
+                <span>Visibility</span>
+                <div>
+                    <img src="./images/visibility.png" alt="">
+                    <p id="visibility">-/- km</p>
+                </div>
+            </div>
+
+            <div class="more-info">
+                <span>Feels Like</span>
+                <div>
+                    <img src="./images/temperature.png" alt="">
+                    <p id="feels-like">-/- &deg;c</p>
+                </div>
+            </div>
+            <!-- HUMIDITY, PRESSURE, VISIBILITY, FEELS-LIKE INSIDE HIGHLIGHTS DATA SECTION STARTS HERE -->
+        </section>
+        <!-- HIGHLIGHTS DATA SECTION ENDS HERE -->
+
+        <!-- FIVE DAYS FORECAST SECTION START HERE -->
+        <section id="five-days-forecast">
+            <h4>5 Days Forecast</h4>
+            <ul>
+                <!-- DAY 1 WEATHER FORECAST -->
+                <li>
+                    <img src="./images/moon.png" class="day1img" alt="">
+                    <p id="day1 " class="forecastWeather1">-/- &deg;</p>
+                    <p class="forecastDate1">-/-</p>
+                    <p class="label forecastDay1">-/- Day</p>
+                </li>
+                
+                <!-- DAY 2 WEATHER FORECAST -->
+                <li>
+                    <img src="./images/moon.png" class="day2img" alt="">
+                    <p id="day1 " class="forecastWeather2">-/- &deg;</p>
+                    <p class="forecastDate2">-/-</p>
+                    <p class="label forecastDay2">-/- Day</p>
+                </li>
+
+                <!-- DAY 3 WEATHER FORECAST -->
+                <li>
+                    <img src="./images/moon.png" class="day3img" alt="">
+                    <p id="day1 " class="forecastWeather3">-/- &deg;</p>
+                    <p class="forecastDate3">-/-</p>
+                    <p class="label forecastDay3">-/- Day</p>
+                </li>
+
+                <!-- DAY 4 WEATHER FORECAST -->
+                <li>
+                    <img src="./images/moon.png" class="day4img" alt="">
+                    <p id="day1 " class="forecastWeather4">-/- &deg;</p>
+                    <p class="forecastDate4">-/-</p>
+                    <p class="label forecastDay4">-/- Day</p>
+                </li>
+
+                <!-- DAY 5 WEATHER FORECAST -->
+                <li>
+                    <img src="./images/moon.png" class="day5img" alt="">
+                    <p id="day1 " class="forecastWeather5">-/- &deg;</p>
+                    <p class="forecastDate5">-/-</p>
+                    <p class="label forecastDay5">-/- Day</p>
+                </li>
+            </ul>
+        </section>
+        <!-- FIVE DAYS FORECAST SECTION ENDS HERE -->
+
+        <!-- TODAY AT (ALL DAY FORECAST) STARTS SECTION  -->
+        <section id="all-day-forecast">
+            <h4>Today at</h4>
+            <div class="inner-cards">
+
+                <div class="card">
+                    <p id="cardTime1">-/- AM</p>
+                    <img src="./images/suncloud.png" class="todaAtIcon1" alt="">
+                    <p id="cardWeather1">-/- &deg;</p>
+                    <div>
+                        <img src="./images/direction.png" alt="">
+                        <span id="cardSpeed1">-/- km</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <p id="cardTime2">-/- AM</p>
+                    <img src="./images/suncloud.png" class="todaAtIcon2" alt="">
+                    <p id="cardWeather2">-/- &deg;</p>
+                    <div>
+                        <img src="./images/direction.png" alt="">
+                        <span id="cardSpeed2">-/- km</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <p id="cardTime3">-/- AM</p>
+                    <img src="./images/suncloud.png" class="todaAtIcon3" alt="">
+                    <p id="cardWeather3">-/- &deg;</p>
+                    <div>
+                        <img src="./images/direction.png" alt="">
+                        <span id="cardSpeed3">-/- km</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <p id="cardTime4">-/- AM</p>
+                    <img src="./images/suncloud.png" class="todaAtIcon4" alt="">
+                    <p id="cardWeather4">-/- &deg;</p>
+                    <div>
+                        <img src="./images/direction.png" alt="">
+                        <span id="cardSpeed4">-/- km</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <p id="cardTime5">-/- AM</p>
+                    <img src="./images/suncloud.png" class="todaAtIcon5" alt="">
+                    <p id="cardWeather5">-/- &deg;</p>
+                    <div>
+                        <img src="./images/direction.png" alt="">
+                        <span id="cardSpeed5">-/- km</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <p id="cardTime6">-/- AM</p>
+                    <img src="./images/suncloud.png" class="todaAtIcon6" alt="">
+                    <p id="cardWeather6">-/- &deg;</p>
+                    <div>
+                        <img src="./images/direction.png" alt="">
+                        <span id="cardSpeed6">-/- km</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <p id="cardTime7">-/- AM</p>
+                    <img src="./images/suncloud.png" class="todaAtIcon7" alt="">
+                    <p id="cardWeather7">-/- &deg;</p>
+                    <div>
+                        <img src="./images/direction.png" alt="">
+                        <span id="cardSpeed7">-/- km</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <p id="cardTime8">-/- AM</p>
+                    <img src="./images/suncloud.png" class="todaAtIcon8" alt="">
+                    <p id="cardWeather8">-/- &deg;</p>
+                    <div>
+                        <img src="./images/direction.png" alt="">
+                        <span id="cardSpeed8">-/- km</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- TODAY AT (ALL DAY FORECAST) ENDS SECTION  -->
+    </main>
+    <!-- MAIN SECTION ENDS HERE -->
+    <script src="./script.js"></script>
+</body>
+
+</html>

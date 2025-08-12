@@ -1,0 +1,333 @@
+ * {
+     Margin: 0;
+     Padding: 0;
+     Box-sizing: border-box;
+     Font-family: arial;
+ }
+
+ html,
+ body {
+     Width: 100%;
+     Height: 100%;
+     background-color: var(--bodyColor);
+     color: var(--color);
+     overflow-x: hidden;
+ }
+
+ /******************************************************/
+ /* COLOR VARIABLE START*/
+ :root {
+     --bgColor: #1c1c1e;
+     --color: rgb(212, 212, 212);
+     --spanColor: gray;
+     --bodyColor: #0f0f0f;
+ }
+
+ /* COLOR VARIABLE END*/
+ /******************************************************/
+
+ span:first-child {
+     /* FOR ALL HEADINGS INSIDE HIGHLIGHTS SECTION */
+     color: var(--spanColor);
+ }
+
+ /******************************************************/
+ /* HEADER STARTS HERE */
+ #logo {
+     font-size: 30px;
+     letter-spacing: 1px;
+     display: flex;
+     justify-content: start;
+     align-items: center;
+     margin: 10px;
+ }
+
+ #logo img {
+     height: 50px;
+     margin-right: 5px;
+     transform: translateY(-3px);
+ }
+
+ /* NAVBAR STARTS HERE */
+ nav {
+     margin: 25px;
+     display: flex;
+     justify-content: space-evenly;
+     flex-wrap: wrap;
+     width: 100%;
+ }
+
+
+ #searchBox {
+     background-color: var(--bgColor);
+     color: var(--color);
+     outline: none;
+     border: none;
+     border-radius: 50px;
+     padding: 5px 0 5px 10px;
+     width: 25vw;
+     height: 40px;
+
+     &:focus {
+         border: 2px solid rgb(56, 56, 56);
+     }
+ }
+
+ nav button {
+     background-color: var(--bgColor);
+     color: var(--color);
+     padding: 5px 10px;
+     border-radius: 50px;
+     border: none;
+     height: 35px;
+     text-align: center;
+     cursor: pointer;
+ }
+
+ nav #searchButton {
+     border-radius: 50px;
+     position: relative;
+     right: 46px;
+     top: 4px;
+     height: 36px;
+
+     &:hover {
+         background-color: #2e2e2e;
+     }
+ }
+
+ #searchButton img {
+     height: 20px;
+ }
+
+ nav #locationButton {
+     background-color: rgb(255, 128, 105);
+     color: #0f0f0f;
+     margin-top: 2px;
+
+     &:hover {
+         border: 3px solid gray;
+     }
+ }
+
+ /* NAVBAR ENDS HERE */
+ /* HEADER ENDS HERE */
+ /******************************************************/
+
+ /******************************************************/
+ /* MAIN SECTION STARTS HERE */
+ main {
+     display: flex;
+     flex-direction: row;
+     flex-wrap: wrap;
+     min-width: 90vw;
+ }
+
+ section {
+     /* FOR ALL SECTIONS */
+     margin: 10px;
+ }
+
+ /******************************************************/
+ /* CURRENT DATA STARTS HERE */
+ main #currentData {
+     height: 365px;
+     width: 330px;
+     padding: 20px;
+     background-color: var(--bgColor);
+     border-radius: 20px;
+ }
+
+ main #currentData .date,
+ .location {
+     display: flex;
+     color: gray;
+ }
+
+ #temp {
+     display: flex;
+     justify-content: space-between;
+ }
+
+ #temp img {
+     transform: translate(-40px);
+     height: 80px;
+ }
+
+ #temperature {
+     font-size: 60px;
+     font-weight: 100;
+ }
+
+ .date p,
+ .location p {
+     position: relative;
+     top: 5px;
+     left: 5px;
+ }
+
+ /* CURRENT DATA ENDS HERE */
+ /******************************************************/
+
+ /******************************************************/
+ /* HIGHLIGHTS SECTION STARTS HERE */
+ main #highlights {
+     max-width: 1130px;
+     border-radius: 20px;
+     padding: 10px;
+     background-color: var(--bgColor);
+     overflow: auto;
+     display: flex;
+     flex-wrap: wrap;
+ }
+
+ #highlights div { /* FOR ALL DIVS INSIDE HIGHLIGHTS SECTION */
+     width: 534px;
+     margin: 10px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     flex-wrap: wrap;
+     background-color: var(--bodyColor);
+     padding: 10px;
+     border-radius: 20px;
+ }
+
+ #highlights #air-quality {
+     padding: 0 10px 10px 10px;
+     display: flex;
+     justify-content: space-between;
+     flex-wrap: wrap;
+ }
+
+ #air-quality p {
+     padding: 10px 0 0;
+ }
+
+ #air-quality-badge {
+     background-color: tomato;
+     color: #0f0f0f;
+     width: 90px;
+     height: 30px;
+     padding: 5px;
+     border-radius: 20px;
+     text-align: center;
+ }
+
+ #highlights .outer-title {
+     padding: 0;
+ }
+
+ #sunrise-set h4 {
+     padding: 10px;
+ }
+
+ #sunrise-set #inner {
+     width: 100%;
+     display: flex;
+     justify-content: space-around;
+ }
+
+ #inner .rise {
+     max-width: 150px;
+     padding: 0px;
+     display: flex;
+     justify-content: space-evenly;
+ }
+
+ .rise span>p {
+     padding-top: 7px;
+ }
+
+ #highlights .more-info {
+     width: 257px;
+     height: 100px;
+ }
+
+ .more-info span {
+     padding: 10px 0 0 10px;
+ }
+
+ /* HIGHLIGHTS SECTION STARTS HERE */
+ /******************************************************/
+
+ /******************************************************/
+ /* FIVE DAYS FORECAST SECTION STARTS HERE */
+ main #five-days-forecast ul li,
+ .day1 {
+     list-style: none;
+     display: flex;
+     align-items: center;
+     justify-content: space-around;
+     padding: 10px;
+ }
+
+ main #five-days-forecast {
+     width: 330px;
+     border-radius: 20px;
+     background-color: var(--bgColor);
+ }
+
+ #five-days-forecast h4 {
+     padding: 20px;
+ }
+
+ #five-days-forecast .label {
+     color: gray;
+ }
+
+ ul li img {
+    height: 42px;
+ }
+ /* FIVE DAYS FORECAST SECTION STARTS HERE */
+ /******************************************************/
+
+ /******************************************************/
+ /* ALL DAY FORECAST (TODAT AT) SECTION STARTS HERE */
+ #all-day-forecast {
+     width: 1130px;
+     height: 320px;
+     border-radius: 20px;
+     background-color: var(--bgColor);
+     overflow: auto;
+ }
+
+ #all-day-forecast h4 {
+     padding: 20px 0 0 20px;
+ }
+
+ #all-day-forecast .card>img {
+     height: 50px;
+     width: 50px;
+ }
+
+ #all-day-forecast::-webkit-scrollbar {
+     display: none;
+ }
+
+ .inner-cards {
+     display: flex;
+     padding: 20px;
+ }
+
+ #all-day-forecast .card {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-direction: column;
+     gap: 10px;
+     padding: 20px;
+     min-width: 130px;
+     height: 210px;
+     background-color: var(--bodyColor);
+     border-radius: 10px;
+     margin: 13px;
+ }
+
+ .card div {
+     display: flex;
+     align-items: center;
+     gap: 10px;
+ }
+ /* ALL DAY FORECAST (TODAT AT) SECTION STARTS HERE */
+ /******************************************************/
