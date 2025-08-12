@@ -5,7 +5,7 @@ Weather.X is a sleek and modern **web-based weather application** that provides 
 ## 📸 Screenshot
 
 _A screenshot of the application in action._
-![Weather.X Screenshot](images/screenshot.png)
+![Weather.X Screenshot](images/Screenshot.png)
 
 ## 🌐 Live Demo
 
@@ -37,3 +37,4 @@ _A screenshot of the application in action._
 - **JavaScript (ES6+)** – Dynamic functionality, API integration, UI updates.
 - **[OpenWeatherMap API](https://openweathermap.org/api)** – Comprehensive weather and air quality data.
 - **[Nominatim OpenStreetMap API](https://nominatim.openstreetmap.org/)** – Convert geographic coordinates to city & country names.
+
